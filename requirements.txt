@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-openai
+langfuse
+fastapi
+uvicorn
+pydantic
+python-dotenv
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
